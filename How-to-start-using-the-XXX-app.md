@@ -17,10 +17,10 @@ After installing the app and deciding on your settings, you can choose your payi
 * anual
 * free trial
 
-Now you need to create your account. You can login with:
-* your Facebook account
-* your email
-* your Apple account
+Now you need to create your account. You can login with your:
+* Facebook account
+* email
+* Apple account
 
 ### Result
 Once you have followed the above steps, you are now ready to start using the app. You can start by taking the assessment test and getting a custom learning plan. 
