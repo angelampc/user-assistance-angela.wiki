@@ -1,20 +1,26 @@
 ## XXX app onboarding
 ### Summary
-_In this document you will find instructions how to you start using the XXX app your iPhone._
+In this document you will find instructions how to you start using the XXX app your iPhone.
 ### Prerequisites
-_You will need to go to the Apple Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app._
+You will need to go to the Apple Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app.
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
-### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
-### Example
-_In this section example on performing the steps to achieve the expected result._
+1. Tap the XXX app on your screen.
+2. On the first screen, you need to ask the question "why are you practicing English" by choosing from a list of options.
+3. On the following screen, you need to choose your native language.
+4. You need to specify what is your English level (beginner, intermediate and advanced).
+5. After that you need to define your practice goals (casual, medium or serious practice).
+6. You also need to define at what time you want daily reminders to be sent (morning, noon or evening).
+7. You are ready to get started! 
 
-## Reference
-### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+After installing the app and deciding on your settings, you can choose your paying plan:
+* monthly
+* anual
+* free trial
+
+Now you need to create your account. You can login with:
+* your Facebook account
+* your email
+* your Apple account
 
 
 
