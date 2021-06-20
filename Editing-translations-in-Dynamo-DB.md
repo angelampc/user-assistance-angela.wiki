@@ -9,8 +9,8 @@ Editing translations in staging:
 1. Go to Services -> Database -> Dynamo DB.
 2. Choose the region, for staging XXX.
 3. Select “Tables” and “Ghost-dictionary-cache".
-4. Go to the tab “Items”
-5. Bellow, click on “Add filter” and on Filter write “text” and type the string you are searching for
+4. Go to the tab “Items”.
+5. Bellow, click on “Add filter” and on Filter write “text” and type the string you are searching for.
 6. Then go to the translation, click on the pensil icon and on "Translation map", edit the translation.
 7. Save after you have completed the changes.
 
@@ -19,8 +19,8 @@ Editing translations in production:
 1. Do steps 1 and 2 from the list above.
 2. Choose the region for production XXX.
 3. Select "tables" and “dictionary-cache”.
-4. Go to items
-5. Select “Query” and generate an hash of the sentence/word you are looking for. (You can generate the hash here: https://www.xorbin.com/tools/sha256-hash-calculator) 
+4. Go to items.
+5. Select “Query” and generate an hash of the sentence/word for which you want to edit the translation. (You can generate the hash here: https://www.xorbin.com/tools/sha256-hash-calculator) 
 6. Copy it to String = and write def_ before the hash
 7. Then go to the translation, click on the pensil icon and on Translation map, edit the translation.
 8. Save after you have completed the changes.
