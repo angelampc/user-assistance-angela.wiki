@@ -1,4 +1,4 @@
-## XXX app onboarding
+## How to start using the XXX app
 ### Summary
 In this document you will find instructions how to you start using the XXX app your iPhone.
 ### Prerequisites
