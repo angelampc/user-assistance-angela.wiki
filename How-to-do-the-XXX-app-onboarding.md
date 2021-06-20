@@ -22,6 +22,7 @@ Now you need to create your account. You can login with:
 * your email
 * your Apple account
 
-
+### Result
+Once you have followed the above steps, you are now ready to start using the app. You can start by taking the assessment test and getting a custom learning plan. 
 
 
