@@ -2,10 +2,11 @@
 ### Summary
 In this document you will find instructions on how to edit translations in Dynamo DB tables in staging and in production.
 ### Prerequisites
-You will need to have access to https://console.aws.amazon.com/ 
+You will need to have access to https://console.aws.amazon.com/ Make sure you have your username and password.
 ### Steps
-Adding translations in staging:
-1. Go to Services, Database, Dynamo DB.
+Editing translations in staging:
+
+1. Go to Services -> Database -> Dynamo DB.
 2. Choose the region, for staging XXX.
 3. Select “Tables” and “Ghost-dictionary-cache".
 4. Go to the tab “Items”
