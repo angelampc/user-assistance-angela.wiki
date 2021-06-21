@@ -1,8 +1,8 @@
 ## How to start using the XXX app
 ### Summary
-In this document you will find instructions how to you start using the XXX app your iPhone.
+In this document you will find instructions how to you start using the XXX app your mobile phone (Android or iPhone).
 ### Prerequisites
-You will need to go to the Apple Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app.
+You will need to go to the Apple Store or the Google Play Store and install the XXX app. Make sure the application is installed on your phone. You can use the search field to check if you have the app.
 ### Steps
 1. Tap the XXX app on your screen.
 2. On the first screen, you need to ask the question "why are you practicing English" by choosing from a list of options.
@@ -12,12 +12,12 @@ You will need to go to the Apple Store and install the XXX app. Make sure the ap
 6. You also need to define at what time you want daily reminders to be sent (morning, noon or evening).
 7. You are ready to get started! 
 
-After installing the app and deciding on your settings, you can choose your paying plan:
+**After installing the app and deciding on your settings, you can choose your paying plan:**
 * monthly
 * anual
 * free trial
 
-Now you need to create your account. You can login with your:
+**Now you need to create your account. You can login with your:**
 * Facebook account
 * email
 * Apple account
