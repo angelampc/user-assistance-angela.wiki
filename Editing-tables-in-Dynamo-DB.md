@@ -4,7 +4,7 @@ In this document you will find instructions on how to edit tables in Dynamo DB i
 ### Prerequisites
 You will need to have access to https://console.aws.amazon.com/ Make sure you have an account ID or an account alias. You also need an IAM user name and the corresponding password.
 ### Steps
-Editing tables in staging:
+**Editing tables in staging:**
 
 1. Go to Services -> Database -> Dynamo DB.
 2. Choose the XXX region, for staging.
@@ -16,7 +16,7 @@ Editing tables in staging:
 8. The result of your search will be presented on a table and you can now edit the column that you need to change.
 7. Save after you have completed the changes.
 
-Editing tables in production:
+**Editing tables in production:**
 
 1. Do steps 1 and 2 from the list above.
 2. Choose the region XXX for production.
