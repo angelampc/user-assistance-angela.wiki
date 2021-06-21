@@ -2,7 +2,7 @@
 ### Summary
 In this document you will find instructions on how to edit translations in Dynamo DB tables in staging and in production.
 ### Prerequisites
-You will need to have access to https://console.aws.amazon.com/ Make sure you have your username and password.
+You will need to have access to https://console.aws.amazon.com/ Make sure you have an account ID or an account alias. You also need an IAM user name and the corresponding password.
 ### Steps
 Editing translations in staging:
 
